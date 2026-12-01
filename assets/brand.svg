@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Hesap Açmadan Önce logosu</title>
+  <rect x="2" y="2" width="60" height="60" rx="19" fill="#164a38"/>
+  <path d="M17 25.5 32 17l15 8.5v20a2 2 0 0 1-2 2H19a2 2 0 0 1-2-2v-20Z" fill="#fff" opacity=".14"/>
+  <path d="M17 26 32 17l15 9M21 29v15m7-15v15m8-15v15m7-15v15M18 47h28" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="47" cy="17" r="10" fill="#b68a42"/>
+  <path d="m43.5 17 2.2 2.2 4.8-5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
