@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Banka hesabı açmadan önce ihtiyacını belirle, soruları öğren ve bütçene göre karar ver.">
+  <title>Hesap Açmadan Önce — Bağımsız Banka Rehberi</title>
+  <link rel="icon" type="image/svg+xml" href="assets/brand.svg">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Ana sayfa">
+        <img class="brand-logo" src="assets/brand.svg" alt="">
+        <span>Hesap Açmadan Önce</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Ana menü">
+        <a href="#ihtiyac">İhtiyacın</a>
+        <a href="#sorular">Sorular</a>
+        <a href="#gruplar">Gruplar</a>
+        <a href="#kampanyalar">Kampanyalar</a>
+        <a href="#sorunlar">Gerçek Sorunlar</a>
+        <a href="#bankalar">Bankalar</a>
+        <a href="#butce">Bütçe</a>
+      </nav>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobileNav">Menü</button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobil menü">
+      <a href="#ihtiyac">İhtiyacın</a>
+      <a href="#sorular">Sorular</a>
+      <a href="#gruplar">Gruplar</a>
+      <a href="#kampanyalar">Kampanyalar</a>
+      <a href="#sorunlar">Gerçek Sorunlar</a>
+      <a href="#bankalar">Bankalar</a>
+      <a href="#butce">Bütçe</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Bağımsız hesap açma rehberi</p>
+        <h1>İhtiyacını söyle. Satılmak isteneni ayır.</h1>
+        <p class="hero-lead">
+          Bankaya gitmeden önce ne kullanacağını, hangi ücretleri kabul edip hangisini istemediğini belirle.
+          İlk olarak sorular; sonra kart, paket ve kampanya karşılaştırması.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#ihtiyac">İhtiyaçlarımı belirle</a>
+          <a class="button button-light" href="#bankalar">Banka rehberleri</a>
+        </div>
+      </div>
+      <aside class="warning-panel" aria-label="Önemli uyarı">
+        <span class="panel-label">İlk soru</span>
+        <blockquote>“Bunu istemeden hesap açabilir miyim?”</blockquote>
+        <p>Kredi kartı, sigorta, paket veya mobil bankacılığın zorunlu olup olmadığını personelden açıkça sorun.</p>
+      </aside>
+    </section>
+
+    <section class="content-shell" id="ihtiyac">
+      <div class="section-heading">
+        <p>1 · İhtiyacını belirle</p>
+        <h2>Bankada hangi işlemleri yapacaksın?</h2>
+      </div>
+      <div class="need-layout">
+        <fieldset class="planner-block">
+          <legend>Hesap amacı</legend>
+          <label class="radio-card"><input type="radio" name="purpose" value="maaş ve günlük harcamalar"><span><strong>Maaş ve günlük harcamalar</strong><small>ATM, EFT, kart ve mobil kullanım</small></span></label>
+          <label class="radio-card"><input type="radio" name="purpose" value="çocuk veya aile hesabı"><span><strong>Çocuk veya aile hesabı</strong><small>Veli izni, limit ve bildirim</small></span></label>
+          <label class="radio-card"><input type="radio" name="purpose" value="birikim veya eğitim"><span><strong>Birikim veya eğitim</strong><small>Hedef, vade ve erişim</small></span></label>
+          <label class="radio-card"><input type="radio" name="purpose" value="emekli maaş hesabı"><span><strong>Emekli maaş hesabı</strong><small>Maaş avantajı ve geri ödeme koşulu</small></span></label>
+        </fieldset>
+
+        <fieldset class="planner-block">
+          <legend>Yalnızca istediklerin</legend>
+          <label class="check-row"><input type="checkbox" value="banka kartı" checked><span><strong>Banka kartı</strong><small>ATM ve harcama limiti</small></span></label>
+          <label class="check-row"><input type="checkbox" value="mobil bankacılık" checked><span><strong>Mobil bankacılık</strong><small>Şifre, bildirim ve güvenlik</small></span></label>
+          <label class="check-row"><input type="checkbox" value="kredi kartı"><span><strong>Kredi kartı</strong><small>Yalnızca gerçekten gerekirse</small></span></label>
+          <label class="check-row"><input type="checkbox" value="sigorta veya ek paket"><span><strong>Sigorta veya ek paket</strong><small>Varsayılan olarak kabul etmeme</small></span></label>
+        </fieldset>
+      </div>
+      <button class="button button-dark" id="createPlan" type="button">İhtiyaç listemi oluştur</button>
+      <div class="plan-output" id="planOutput" aria-live="polite">
+        <label for="planText">Şubede veya telefon bankacılığında göstereceğin ifade</label>
+        <textarea id="planText" readonly></textarea>
+        <button class="copy-button" id="copyPlan" type="button">Metni kopyala</button>
+      </div>
+    </section>
+
+    <section class="content-shell" id="sorular">
+      <div class="section-heading">
+        <p>2 · Bankaya sorulacak sorular</p>
+        <h2>Cevabı “evet” veya “hayır” olan sorularla netleş</h2>
+      </div>
+      <div class="question-grid" id="questionGrid"></div>
+    </section>
+
+    <section class="audience-section" id="gruplar">
+      <div class="content-shell">
+        <div class="section-heading">
+          <p>Hedef gruplara göre rehber</p>
+          <h2>Durumuna uygun kontrol listesini seç</h2>
+        </div>
+        <div class="audience-grid" id="audienceGrid"></div>
+      </div>
+    </section>
+
+    <section class="content-shell" id="kampanyalar">
+      <div class="section-heading">
+        <p>Kampanya kontrolü</p>
+        <h2>Kupon değil; maliyet ve süre karşılaştırması yap</h2>
+      </div>
+      <div class="campaign-grid" id="campaignGrid"></div>
+    </section>
+
+    <section class="problem-section" id="sorunlar">
+      <div class="content-shell">
+        <div class="section-heading section-heading-light">
+          <p>Gerçek müşteri sorunları</p>
+          <h2>Banka masasında yaşanabilen durumlar</h2>
+        </div>
+        <div class="problem-grid" id="problemGrid"></div>
+      </div>
+    </section>
+
+    <section class="content-shell" id="bankalar">
+      <div class="section-heading">
+        <p>Banka başına ayrı rehber</p>
+        <h2>İhtiyacına göre bankayı aç ve kontrol listesini incele</h2>
+      </div>
+      <div class="bank-grid" id="bankGrid"></div>
+    </section>
+
+    <section class="budget-section" id="butce">
+      <div class="content-shell">
+        <div class="section-heading"><p>Mali kontrol</p><h2>Gelirin ve giderlerin kart önerisini belirlesin</h2></div>
+        <div class="budget-layout">
+          <div class="budget-controls">
+            <label>Aylık gelir <input id="income" type="number" min="0" step="500" value="30000"></label>
+            <label>Zorunlu gider <input id="expenses" type="number" min="0" step="500" value="18000"></label>
+            <label>Ayda EFT/FAST sayısı <input id="transfers" type="number" min="0" max="100" value="4"></label>
+            <label>Aylık kart harcaması <input id="cardSpend" type="number" min="0" step="500" value="3000"></label>
+            <button class="button button-dark" id="calculateBudget" type="button">Bütçeye göre kontrol et</button>
+          </div>
+          <div class="budget-result" id="budgetResult" aria-live="polite">
+            <span>Karar sonucu</span>
+            <h3 id="budgetTitle">Gelir ve giderlerini gir</h3>
+            <p id="budgetText">Aylık kullanılabilir tutarın kart ve paket kararını belirleyecek.</p>
+            <div id="budgetAdvice"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sources-section" id="kaynaklar">
+      <div class="content-shell">
+        <div class="section-heading"><p>Resmî kaynaklar</p><h2>Kararı vermeden önce doğrula</h2></div>
+        <div class="source-grid" id="sourceGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="content-shell footer-inner">
+      <div>
+        <p><strong>Hesap Açmadan Önce</strong> · Bağımsız eğitim içeriği</p>
+        <nav class="footer-links" aria-label="Yasal bilgiler">
+          <a href="kullanim-sartlari.html">Kullanım Şartları</a>
+          <a href="gizlilik-politikasi.html">Gizlilik Politikası</a>
+          <a href="lisans.html">Lisans Bilgileri</a>
+        </nav>
+      </div>
+      <p>Bu site bankacılık ürünü satmaz veya yatırım tavsiyesi vermez. Güncel tarifeleri ve sözleşmeleri resmî kurumlarda doğrulayın.</p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
