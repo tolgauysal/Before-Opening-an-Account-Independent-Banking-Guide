@@ -1,0 +1,8 @@
+[
+  {"title":"Prosedürmüş gibi kredi kartı veriliyor","text":"Hesap açmak için kredi kartı zorunlu değilken kart veya limit yaratılabiliyor. Açıklama yazılı istenmelidir.","action":"Kartın aidatı ve açılış zorunluluğunu sor; istemiyorsan sözleşmede görünmesini engelle."},
+  {"title":"Ücretsiz paket ücretliye dönüyor","text":"İlk dönem masrafsız gösterilen ürün kampanya bitince aylık paket veya SMS ücreti ekleyebilir.","action":"Bitiş tarihi, otomatik yenileme ve iptal kanalını yazdır."},
+  {"title":"Mobil izinler bir arada sunuluyor","text":"Mobil bankacılık, pazarlama mesajı ve kredi değerlendirmesi tek onay alanıyla karıştırılabilir.","action":"Zorunlu güvenlik izni ile isteğe bağlı pazarlama iznini ayır."},
+  {"title":"Çocuk kartının limiti yüksek ayarlanıyor","text":"ATM, çevrim içi, EFT ve harcama limitleri tek kutuda yükseğe çıkabilir.","action":"Her limiti ayrı belirle; veli bildirimi ve kayıp bloke kanalı ekle."},
+  {"title":"Kart kaybında işlem uzuyor","text":"Sahte işlem itirazı, bloke ve yeni kart süreçleri referans numarası olmadan takip edilemeyebilir.","action":"Kayıt numarası, süre, gerekli belgeler ve üst başvuru yollarını al."},
+  {"title":"Şikâyet sözlü kalıyor","text":"Personelin sorunu düzelteceğini söylemesi yeterli değildir; yazılı başvuru ve takip numarası gerekir.","action":"Banka şikâyetini kaydet, BDDK 121 hattını ve Hakem Heyeti şartını kontrol et."}
+]

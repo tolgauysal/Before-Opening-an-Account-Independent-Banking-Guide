@@ -1,0 +1,7 @@
+[
+  {"title":"İlk yıl ücretsiz paket","text":"Ücretsiz sürenin bitiş tarihi, sonrasındaki aylık ücret ve otomatik uzama şartını yazdır.","check":"Ücretsiz sürenin son fiyatını karşılaştır"},
+  {"title":"Puan veya indirim kampanyası","text":"Puan için ekstra harcama yapma; puan değeri ile artan kart harcaması ve aidatı karşılaştır.","check":"Net kazanç, artan harcamadan fazla mı?"},
+  {"title":"Maaş avantajı","text":"Maaşın zamanında gelmesi, belirli işlem yapılması veya maaşı değiştirmemenin avantajı koruyup korumadığını öğren.","check":"Maaş şartı bozulursa ücret ne olur?"},
+  {"title":"Aidatsız kredi kartı","text":"Aidatsız kartın promosyon, limit artışı veya minimum harcama şartını incele; gerçekten istendiğine emin ol.","check":"Kart hesap için zorunlu mu?"},
+  {"title":"Emekli kampanyası","text":"Tavsiye edilen ürünün fiyatı, kredi kullanımı veya sigorta zorunluluğu ile bağlı olup olmadığını ayrıştır.","check":"Yan paketi istemeden kampanya alınabilir mi?"}
+]

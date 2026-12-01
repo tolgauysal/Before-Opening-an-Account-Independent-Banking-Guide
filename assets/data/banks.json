@@ -1,0 +1,14 @@
+[
+  {"name":"Ziraat Bankası","mark":"Z","class":"ziraat","summary":"Devlet bankası · hesap ve mobil öncesi kontrol","page":"assets/bankalar/ziraat.html","official":"https://www.ziraatbank.com.tr/"},
+  {"name":"İş Bankası","mark":"İŞ","class":"isbank","summary":"İşCep · kart · paket şartları","page":"assets/bankalar/is-bankasi.html","official":"https://www.isbank.com.tr/"},
+  {"name":"Garanti BBVA","mark":"G","class":"garanti","summary":"Mobil · genç ürünleri · aidat","page":"assets/bankalar/garanti-bbva.html","official":"https://www.garantibbva.com.tr/"},
+  {"name":"Yapı Kredi","mark":"Y","class":"yapikredi","summary":"World · uygulama · faiz kontrolü","page":"assets/bankalar/yapi-kredi.html","official":"https://www.yapikredi.com.tr/"},
+  {"name":"Akbank","mark":"A","class":"akbank","summary":"Akbank Mobil · limit · kampanya","page":"assets/bankalar/akbank.html","official":"https://www.akbank.com/"},
+  {"name":"VakıfBank","mark":"V","class":"vakif","summary":"Çocuk hesabı · şube · mobil","page":"assets/bankalar/vakifbank.html","official":"https://www.vakifbank.com.tr/"},
+  {"name":"Halkbank","mark":"H","class":"halk","summary":"Hesap · çocuk · mobil koşullar","page":"assets/bankalar/halkbank.html","official":"https://www.halkbank.com.tr/"},
+  {"name":"QNB","mark":"Q","class":"qnb","summary":"Kampanya · kart · dijital kanal","page":"assets/bankalar/qnb.html","official":"https://www.qnb.com.tr/"},
+  {"name":"DenizBank","mark":"D","class":"deniz","summary":"Fast · kart · mobil bildirim","page":"assets/bankalar/denizbank.html","official":"https://www.denizbank.com/"},
+  {"name":"TEB","mark":"T","class":"teb","summary":"Aile · mobil · işlem limitleri","page":"assets/bankalar/teb.html","official":"https://www.teb.com.tr/"},
+  {"name":"Türkiye Finans","mark":"TF","class":"turkfinans","summary":"Katılım · kâr payı · maliyet","page":"assets/bankalar/turkiye-finans.html","official":"https://www.turkiyefinans.com.tr/"},
+  {"name":"Enpara","mark":"E","class":"enpara","summary":"Dijital hesap · kimlik · limit","page":"assets/bankalar/enpara.html","official":"https://www.enpara.com/"}
+]

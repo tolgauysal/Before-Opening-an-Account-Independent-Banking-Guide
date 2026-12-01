@@ -1,0 +1,10 @@
+[
+  {"title":"Hesabımı açmak zorunlu mu?","text":"Hesap açmak için kredi kartı, sigorta veya ek paket gerçekten gerekli mi? İstisna varsa yazılı iste."},
+  {"title":"Aylık işletim ücreti nedir?","text":"Kart paketleri, hesabın ilk yılı ve kampanya sonrasında oluşan toplam ücretleri aynı tabloda iste."},
+  {"title":"Kampanya ne zaman bitiyor?","text":"İndirim süresi, otomatik paket dönüşümü, muafiyet koşulu ve yeni tarife tarihini öğren."},
+  {"title":"Kredi kartı aidatı nedir?","text":"Aidat, asgari ödeme, gecikme faizi, limit artışı ve taksit faizi ayrı ayrı yazdırılmalı."},
+  {"title":"Çevrim içi işlem limiti ne kadar?","text":"ATM, EFT, mağaza harcaması ve internet alışverişinin limiti ayrı ayarlanabiliyor mu?"},
+  {"title":"18 yaş altı işlemler nasıl korunuyor?","text":"Veli/vasi onayı, bildirim, kart limiti ve işlem yetkisi kim tarafından belirleniyor?"},
+  {"title":"Pazarlama izni zorunlu mu?","text":"SMS, çağrı ve kişisel veri paylaşımı hesabın zorunlu hizmetiyle ayrı mı; ayrı karar verebiliyor musun?"},
+  {"title":"Nasıl iptal veya kapatılır?","text":"Hesap, kart ve paket ayrı ayrı mı kapatılır, bekleme süresi ve ücret var mı; yazılı prosedür iste."}
+]
