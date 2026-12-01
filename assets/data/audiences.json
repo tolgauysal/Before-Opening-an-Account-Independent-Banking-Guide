@@ -1,0 +1,7 @@
+[
+  {"title":"Çocuklar · 0–17","text":"Hesapta veli/vasi yetkisi, yaşa göre kart limiti, EFT izni, ATM çekimi ve bildirimleri ayrı belirle.","priority":"Güvenlik ve veli kontrolü"},
+  {"title":"Yetişkinler","text":"Gereksiz kredi kartı, paket veya sigorta yerine temel hesap, mobil güvenlik ve bütçeye uygun kart limiti seç.","priority":"İhtiyaç ve toplam maliyet"},
+  {"title":"Emekliler","text":"Maaş avantajının süresi, taşınma şartı, düşük işlem ücreti ve kredi veya kefil tekliflerinin gerçek geri ödemesi önemli.","priority":"Sabit gelir ve düşük risk"},
+  {"title":"Çalışanlar","text":"Maaşta bağlılık, işten ayrılınca avantaj kaybı, EFT/FAST sayısı ve paket ücreti birlikte hesaplanmalı.","priority":"Gelir kararlılığı ve ücretler"},
+  {"title":"18 yaşına yeni girenler","text":"Otomatik limit artışı, kredi kartı ve kampanya tekliflerini açık rıza olmadan kabul etme.","priority":"Kredi borcunu önleme"}
+]
